@@ -1,0 +1,14 @@
+laksmisanto1998
+iddzF6fWZTDKNdJ4
+
+SERVERPORT=4000
+DBURL=mongodb+srv://laksmisanto1998:iddzF6fWZTDKNdJ4@login.afrh4qo.mongodb.net/?retryWrites=true&w=majority&appName=login
+APIROUTES='/api/v1'
+JWT_ACCESS_SECRET=
+JWT_REFRESH_SECRET=
+ACCESS_EXPIRES_IN=10m
+REFRESH_EXPIRES_IN=7d
+COOKIE_SECURE=false     # true in production (HTTPS)
+
+// mongodb+srv://laksmisanto1998:iddzF6fWZTDKNdJ4@login.afrh4qo.mongodb.net/
+// mongodb+srv://laksmisanto1998:iddzF6fWZTDKNdJ4@login.afrh4qo.mongodb.net/?retryWrites=true&w=majority&appName=login
