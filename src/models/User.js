@@ -17,10 +17,6 @@ const userSchema = new mongoose.Schema(
     phone: {
       type: String,
     },
-    avatar: {
-      type: String,
-    },
-
     role: {
       type: String,
       enum: ["user", "merchant", "admin"],
@@ -36,12 +32,6 @@ const userSchema = new mongoose.Schema(
     token: {
       type: String,
     },
-    review: [
-      {
-        type: mongoose.Schema.ObjectId,
-        ref: "Review",
-      },
-    ],
   },
   { timestamps: true }
 );
