@@ -1,4 +1,5 @@
 // utils/sendOTP.js
+
 const nodemailer = require("nodemailer");
 
 async function sendOTP(email, otp) {
@@ -9,7 +10,6 @@ async function sendOTP(email, otp) {
       pass: process.env.EMAIL_PASS,
     },
   });
-
   await transporter.sendMail({
     from: `"Your App" <${process.env.EMAIL_USER}>`,
     to: email,

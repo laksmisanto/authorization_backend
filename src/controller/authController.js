@@ -70,8 +70,9 @@ async function LoginController(req, res) {
 /*====================Verify otp controller function start====================*/
 
 async function VerifyOTPController(req, res) {
-  const { email, otp } = req.body;
-
+  // const { email, otp } = req.body;
+  return res.status(200).json(req.body);
+  /*
   const user = await User.findOne({ email });
   if (!user) return res.status(404).json({ message: "user not found" });
 
@@ -101,6 +102,8 @@ async function VerifyOTPController(req, res) {
     token, // 🔹 Send token to client
     user: { id: user._id, name: user.name, email: user.email, role: user.role },
   });
+
+*/
 }
 
 module.exports = { RegisterController, LoginController, VerifyOTPController };
